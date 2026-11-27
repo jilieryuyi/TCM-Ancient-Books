@@ -1,0 +1,55 @@
+# ---------- 基本信息 ----------
+title: 岐黄书库
+tagline: 中医古籍原文 · 本草方书针灸医案
+description: 本草、方书、伤寒、金匮、针灸、医案等中医古籍原文，按序号浏览，逐部查阅。
+author: 黄熙媛
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# ---------- 地址 ----------
+# 仓库：jilieryuyi/TCM-Ancient-Books，属于项目站点
+# 访问地址：https://jilieryuyi.github.io/TCM-Ancient-Books/
+url: "https://jilieryuyi.github.io"
+baseurl: "/TCM-Ancient-Books"
+
+# ---------- 构建设置 ----------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+encoding: utf-8
+future: true
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: feed.xml
+
+# ---------- 页面默认值 ----------
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: book
+
+# ---------- 排除不参与构建的内容 ----------
+exclude:
+  - .git
+  - .github
+  - _site
+  - .jekyll-cache
+  - node_modules
+  - vendor
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - "*.zip"
+  - "*.baiduyun.downloading"
+  - "*.baiduyun.downloading.cfg"
+
+# ---------- 输出 ----------
+keep_files:
+  - .git
